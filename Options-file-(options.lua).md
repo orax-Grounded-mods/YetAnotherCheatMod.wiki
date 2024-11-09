@@ -1,12 +1,12 @@
 Each options file must return a [Mod_Options](#Mod_Options) table.
 
-The [items](#items) are grouped in a table in the options file. They contain information about which object instances to search for and which values to modify.
+The _items_ are grouped in a table in the options file. They contain information about which object instances to search for and which values to modify.
 
 Comments with an @ are special comments used by [Lua Language Server](https://luals.github.io/).
 
 # Example of an options file
 ```lua
----@diagnostic disable: missing-fields
+---@diagnostic disable: missing-fields -- This is a special comment used by Lua Language Server.
 
 -- It imports the required functions.
 local M = require("lua-mods-libs.options_module")
@@ -145,12 +145,17 @@ This field is set automatically.
 table
 ```
 
+Note: this field represents the table indexes.
+
+
 ## params
 
 
 ```lua
 Mod_Options_Params
 ```
+
+Note: this field does not exist in the options file. It will be added by the Lua script.
 
 
 ---
