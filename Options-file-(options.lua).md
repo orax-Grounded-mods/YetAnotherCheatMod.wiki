@@ -114,7 +114,7 @@ This field is set automatically.
 
 
 ```lua
-Mod_Options_Item[]
+Mod_Options_Params[]
 ```
 
 ## loader
@@ -132,30 +132,6 @@ string
 ```
 
 This field is set automatically.
-
-
----
-
-# Mod_Options_Item
-
-## [integer]
-
-
-```lua
-table
-```
-
-Note: this field represents the table indexes.
-
-
-## params
-
-
-```lua
-Mod_Options_Params
-```
-
-Note: this field does not exist in the options file. It will be added by the Lua script.
 
 
 ---
@@ -193,7 +169,7 @@ Epsilon is used to determine whether two numbers are almost equal in the followi
 
 
 ```lua
-table<integer, fun(instance: UObject, item: Mod_Options_Item):boolean>
+table<integer, fun(instance: UObject, item: Mod_Options_Params):boolean>
 ```
 
 ## id
@@ -245,7 +221,7 @@ Minimum number of instances to find.
 
 
 ```lua
-table<integer, fun(instance: UObject, property: string, value: any, item: Mod_Options_Item):any>
+table<integer, fun(instance: UObject, property: string, value: any, item: Mod_Options_Params):any>
 ```
 
 The list of functions that are called after the property value changes.
@@ -254,7 +230,7 @@ The list of functions that are called after the property value changes.
 
 
 ```lua
-table<integer, fun(instance: UObject, property: string, value: any, item: Mod_Options_Item):any>
+table<integer, fun(instance: UObject, property: string, value: any, item: Mod_Options_Params):any>
 ```
 
 The list of functions that are called before the property value changes.
@@ -303,6 +279,3 @@ boolean
 ```
 
 Will new object instances be updated/patched?
-
-
----
