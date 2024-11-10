@@ -1,4 +1,4 @@
-Each options file must return a [Mod_Options](#Mod_Options) table.
+Each options file must return a [Mod_Options](Types#Mod_Options) table.
 
 The _items_ are grouped in a table in the options file. They contain information about which object instances to search for and which values to modify.
 
