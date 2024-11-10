@@ -15,7 +15,7 @@ local M = require("lua-mods-libs.options_module")
 local items = M.items
 
 -- Default parameters for each item.
-local default = { ---@type Mod_Options_Params
+local default = { ---@type Mod_Options_Item
     -- The list of functions that are called before the property value changes.
     pre = {
         -- This function will check validity of each property.
@@ -44,9 +44,9 @@ local default = { ---@type Mod_Options_Params
 
 -- The insert function will insert the table in the items table.
 items:insert(
--- This table is of type: Mod_Options_Params.
+-- This table is of type: Mod_Options_Item.
     {
-        -- An identifier. This is useful for logging.
+        -- The identifier of this item. This is useful for logging.
         id = "EXAMPLE_SurvivalPlayerCharacter",
 
         -- The name of the class from which instances must inherit.
