@@ -38,7 +38,7 @@ Keybinds : 1
 
 # Install a game save or create your own
 ## Install a game save
-Download and extract the game save into `%userprofile%\Saved Games\Grounded\`.
+Download and extract the game save into `%userprofile%\Saved Games\Grounded\`.  
 https://mega.nz/file/00FEzThA#G9YqKwhpL8yMZw2fHqdSiHjkLl097IBl7czBFKAZodw
 ```
 C:\Users\<user_name>\Saved Games\Grounded
