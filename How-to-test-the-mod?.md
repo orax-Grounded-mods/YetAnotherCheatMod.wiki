@@ -15,6 +15,7 @@ git clone https://github.com/0-F/lua-mods-libs.git ue4ss/Mods/shared/lua-mods-li
 ```
 
 # Edit mods.txt
+Delete the enabled.txt file if you created it.
 Edit `ue4ss/Mods/mods.txt` to add InitMod, oraxQoLMod, TestsMod. The order is important.
 ```ini
 ﻿KismetDebuggerMod : 1
