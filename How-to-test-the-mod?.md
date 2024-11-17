@@ -3,12 +3,12 @@ Install the latest [experimental](https://github.com/UE4SS-RE/RE-UE4SS/releases/
 [zDEV-UE4SS_v3.0.1-189-g15085ad.zip](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-189-g15085ad.zip) should work.
 
 # Install mods
-Install these mods in the `Mods` folder: `InitMod`, `oraxQoLMod`, `TestsMod`.  
+Install these mods in the `Mods` folder: `InitMod`, `YetAnotherCheatMod`, `TestsMod`.  
 Install these shared mods in the `shared` folder: `LuaUnit`, `lua-mods-libs`.  
 One way to install them is to clone these repositories:
 ```console
 git clone https://github.com/orax-Grounded-mods/InitMod.git ue4ss/Mods/InitMod
-git clone https://github.com/orax-Grounded-mods/oraxQoLMod.git ue4ss/Mods/oraxQoLMod
+git clone https://github.com/orax-Grounded-mods/YetAnotherCheatMod.git ue4ss/Mods/YetAnotherCheatMod
 git clone https://github.com/orax-Grounded-mods/TestsMod.git ue4ss/Mods/TestsMod
 git clone https://github.com/orax-Grounded-mods/LuaUnit.git ue4ss/Mods/shared/LuaUnit
 git clone https://github.com/0-F/lua-mods-libs.git ue4ss/Mods/shared/lua-mods-libs
@@ -16,7 +16,7 @@ git clone https://github.com/0-F/lua-mods-libs.git ue4ss/Mods/shared/lua-mods-li
 
 # Edit mods.txt
 Delete the `enabled.txt` file if you created it.  
-Edit `ue4ss/Mods/mods.txt` to add InitMod, oraxQoLMod, TestsMod. The order is important.
+Edit `ue4ss/Mods/mods.txt` to add InitMod, YetAnotherCheatMod, TestsMod. The order is important.
 ```ini
 ﻿KismetDebuggerMod : 1
 CheatManagerEnablerMod : 1
@@ -30,7 +30,7 @@ BPModLoaderMod : 1
 jsbLuaProfilerMod : 0
 
 InitMod : 1
-oraxQoLMod : 1
+YetAnotherCheatMod : 1
 TestsMod : 1
 
 ; Built-in keybinds, do not move up!
