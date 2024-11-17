@@ -1,3 +1,3 @@
-The mod on Nexus Mods: [https://www.nexusmods.com/grounded/mods/107](https://www.nexusmods.com/grounded/mods/107)
+The mod on Nexus Mods: [nexusmods.com/grounded/mods/153](https://www.nexusmods.com/grounded/mods/153)
 
 [Options file (options.lua)](Options-file-(options.lua))
